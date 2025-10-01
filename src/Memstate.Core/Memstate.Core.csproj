@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFramework>net8.0</TargetFramework>
     <AssemblyName>Memstate.Core</AssemblyName>
     <RootNamespace>Memstate</RootNamespace>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>

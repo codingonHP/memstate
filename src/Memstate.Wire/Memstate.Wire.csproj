@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFramework>net8.0</TargetFramework>
     <PackOnBuild>true</PackOnBuild>
     <PackageVersion>0.0</PackageVersion>
     <Authors>Devrex Labs</Authors>

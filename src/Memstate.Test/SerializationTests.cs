@@ -12,6 +12,12 @@ namespace Memstate.Test
     [TestFixture]
     public class SerializationTests
     {
+        static SerializationTests()
+        {
+            // This will re-enable BinaryFormatter only in the test process
+            AppContext.SetSwitch("System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization", true);
+        }
+
         private static IEnumerable<ISerializer> Serializers()
         {
             yield return new WireSerializerAdapter();
